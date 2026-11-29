@@ -117,7 +117,7 @@ export default function App() {
       />
 
       {/* Landing Page Hero Section */}
-      <main className="relative z-10 min-h-screen flex flex-col justify-end pb-10 sm:pb-14 md:pb-16 lg:pb-20 px-5 sm:px-8 md:px-14 overflow-hidden pt-24">
+      <main id="hero-section" className="relative z-10 min-h-screen flex flex-col justify-end pb-10 sm:pb-14 md:pb-16 lg:pb-20 px-5 sm:px-8 md:px-14 overflow-hidden pt-24">
         {/* Mobile Scrim Container: Keeps character 100% visible above while text stays readable below */}
         <div className="max-w-2xl relative z-10 bg-gradient-to-t from-black via-black/85 to-transparent pt-10 pb-2 -mx-5 px-5 sm:-mx-8 sm:px-8 md:p-0 md:bg-none rounded-t-3xl md:rounded-none">
           {/* Crisp, unblurred greeting header */}
